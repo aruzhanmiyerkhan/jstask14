@@ -1,0 +1,84 @@
+/* Ставим какой-нибудь шрифт из Google, чтобы было красиво */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fcf8f5;
+    margin: 0;
+    padding: 20px;
+    color: #260f08;
+}
+
+.container {
+    display: flex; /* Джуны любят флексы везде */
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+/* Сетка товаров */
+.products-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* Ровно 3 колонки */
+    gap: 25px;
+}
+
+.product-item {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.product-item img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Рамка для выбранного товара */
+.selected-border {
+    border: 2px solid #ad2802 !important; /* Чтобы точно перебило! */
+}
+
+/* Кнопка "Add to Cart" */
+.add-to-cart {
+    position: absolute;
+    bottom: -20px; /* Выносим кнопку чуть ниже картинки */
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    border: 1px solid #ad2802;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 160px;
+}
+
+/* Кнопка с плюсом и минусом */
+.qty-btn {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ad2802;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 25px;
+    width: 160px;
+    box-sizing: border-box;
+}
+
+.qty-btn button {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    cursor
